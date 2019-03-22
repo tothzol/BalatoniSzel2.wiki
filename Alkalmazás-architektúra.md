@@ -34,6 +34,8 @@ Minden több példányban létező üzleti objektumhoz tarzozik egy repository, 
 
 Minden üzleti objektum felel azért, hogy a SOAP API-ban definiált adatátviteli objektumot (DTO) elő tudja állítani a saját belső állapota alapján.
 
+![](https://github.com/tothzol/BalatoniSzel2/raw/master/Core.png)
+
 
 # Funkciók megvalósítása
 Egy új üzleti funkcióhoz az alábbiakat kell megvalósítani:
